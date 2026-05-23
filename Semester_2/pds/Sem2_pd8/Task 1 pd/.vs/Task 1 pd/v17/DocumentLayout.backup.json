@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 8\\task 1 pd\\task 1 pd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\ui\\studentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\ui\\studentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\dl\\studentcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\dl\\studentcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\ui\\staffui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\ui\\staffui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\ui\\personui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\ui\\personui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\bl\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\bl\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\dl\\staffcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\dl\\staffcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\bl\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\bl\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\bl\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\bl\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\task 1 pd\\ui\\consoleutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{306E24B5-5F3E-4B86-9D45-6B0FD33B33A4}|Task 1 pd\\Task 1 pd.csproj|solutionrelative:task 1 pd\\ui\\consoleutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StaffUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\StaffUI.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\UI\\StaffUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\StaffUI.cs",
+              "RelativeToolTip": "Task 1 pd\\UI\\StaffUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:46:32.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StaffCRUD.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\DL\\StaffCRUD.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\DL\\StaffCRUD.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\DL\\StaffCRUD.cs",
+              "RelativeToolTip": "Task 1 pd\\DL\\StaffCRUD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:46:31.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\PersonUI.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\UI\\PersonUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\PersonUI.cs",
+              "RelativeToolTip": "Task 1 pd\\UI\\PersonUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:30:05.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\StudentUI.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\UI\\StudentUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\StudentUI.cs",
+              "RelativeToolTip": "Task 1 pd\\UI\\StudentUI.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:16:24.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentCRUD.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\DL\\StudentCRUD.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\DL\\StudentCRUD.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\DL\\StudentCRUD.cs",
+              "RelativeToolTip": "Task 1 pd\\DL\\StudentCRUD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:12:25.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConsoleUtility.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\ConsoleUtility.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\UI\\ConsoleUtility.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\UI\\ConsoleUtility.cs",
+              "RelativeToolTip": "Task 1 pd\\UI\\ConsoleUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:01:45.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\Program.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\Program.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\Program.cs",
+              "RelativeToolTip": "Task 1 pd\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T04:01:39.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Student.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\BL\\Student.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Student.cs",
+              "RelativeToolTip": "Task 1 pd\\BL\\Student.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwC0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T03:55:32.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Staff.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\BL\\Staff.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Staff.cs",
+              "RelativeToolTip": "Task 1 pd\\BL\\Staff.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T03:46:27.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Person.cs",
+              "RelativeDocumentMoniker": "Task 1 pd\\BL\\Person.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 8\\Task 1 pd\\Task 1 pd\\BL\\Person.cs",
+              "RelativeToolTip": "Task 1 pd\\BL\\Person.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T03:38:42.155Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

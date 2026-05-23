@@ -1,0 +1,11 @@
+Computer,24
+Physics,22
+Mathematics,45
+Urdu,77
+Biology,38
+History,66
+Geography,42
+English,26
+Pak,13
+Chemistry,17
+Story,4

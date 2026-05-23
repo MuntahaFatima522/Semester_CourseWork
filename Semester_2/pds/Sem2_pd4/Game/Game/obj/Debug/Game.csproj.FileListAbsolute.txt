@@ -1,0 +1,10 @@
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\bin\Debug\Game.exe.config
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\bin\Debug\Game.exe
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\bin\Debug\Game.pdb
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\bin\Debug\EZInput.dll
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\bin\Debug\EZInput.xml
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\obj\Debug\Game.csproj.Up2Date
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\obj\Debug\Game.exe
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\Game\Game\obj\Debug\Game.pdb

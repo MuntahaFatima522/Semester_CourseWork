@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 2\\pd\\pd\\gamewithclass\\gamewithclass\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|solutionrelative:gamewithclass\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\gamewithclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|solutionrelative:gamewithclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\gamewithclass\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|solutionrelative:gamewithclass\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\gamewithclass\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|solutionrelative:gamewithclass\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\gamewithclass\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7353D4-54E2-4AA9-AF8E-9E8600E0F490}|GameWithClass\\GameWithClass.csproj|solutionrelative:gamewithclass\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Enemy.cs",
+              "RelativeDocumentMoniker": "GameWithClass\\Enemy.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Enemy.cs",
+              "RelativeToolTip": "GameWithClass\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T14:42:30.265Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Maze.cs",
+              "RelativeDocumentMoniker": "GameWithClass\\Maze.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Maze.cs",
+              "RelativeToolTip": "GameWithClass\\Maze.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T14:37:26.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Game.cs",
+              "RelativeDocumentMoniker": "GameWithClass\\Game.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Game.cs",
+              "RelativeToolTip": "GameWithClass\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T14:36:06.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Player.cs",
+              "RelativeDocumentMoniker": "GameWithClass\\Player.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Player.cs",
+              "RelativeToolTip": "GameWithClass\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T13:47:07.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Program.cs",
+              "RelativeDocumentMoniker": "GameWithClass\\Program.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 2\\pd\\pd\\GameWithClass\\GameWithClass\\Program.cs",
+              "RelativeToolTip": "GameWithClass\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T13:46:07.149Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

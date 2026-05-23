@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\problem1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|solutionrelative:problem1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 4\\pd\\problem1\\problem1\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|solutionrelative:problem1\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\problem1\\angle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6E8FA-8D17-4EB5-AD1B-92387F00D244}|Problem1\\Problem1.csproj|solutionrelative:problem1\\angle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Program.cs",
+              "RelativeDocumentMoniker": "Problem1\\Program.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Program.cs",
+              "RelativeToolTip": "Problem1\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwEAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T03:37:07.181Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Angle.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Angle.cs",
+              "RelativeDocumentMoniker": "Problem1\\Angle.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Angle.cs",
+              "RelativeToolTip": "Problem1\\Angle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T04:29:45.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ship.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Ship.cs",
+              "RelativeDocumentMoniker": "Problem1\\Ship.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Problem1\\Problem1\\Ship.cs",
+              "RelativeToolTip": "Problem1\\Ship.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T04:29:47.907Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 4\\pd\\game\\game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|solutionrelative:game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\game\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|solutionrelative:game\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\game\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|solutionrelative:game\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\game\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3DA57B-ACB3-4763-AD0A-9D8E1423BC25}|Game\\Game.csproj|solutionrelative:game\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Enemy.cs",
+              "RelativeDocumentMoniker": "Game\\Enemy.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Enemy.cs",
+              "RelativeToolTip": "Game\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:16:39.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Maze.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Maze.cs",
+              "RelativeDocumentMoniker": "Game\\Maze.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Maze.cs",
+              "RelativeToolTip": "Game\\Maze.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:17:09.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Player.cs",
+              "RelativeDocumentMoniker": "Game\\Player.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Player.cs",
+              "RelativeToolTip": "Game\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:16:19.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Program.cs",
+              "RelativeDocumentMoniker": "Game\\Program.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 4\\pd\\Game\\Game\\Program.cs",
+              "RelativeToolTip": "Game\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:03:14.602Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

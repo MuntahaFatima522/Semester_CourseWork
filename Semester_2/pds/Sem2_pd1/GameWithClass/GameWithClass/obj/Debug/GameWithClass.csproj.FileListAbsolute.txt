@@ -1,0 +1,10 @@
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\obj\Debug\GameWithClass.csproj.AssemblyReference.cache
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\obj\Debug\GameWithClass.csproj.CoreCompileInputs.cache
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\bin\Debug\GameWithClass.exe.config
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\bin\Debug\GameWithClass.exe
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\bin\Debug\GameWithClass.pdb
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\bin\Debug\EZInput.dll
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\bin\Debug\EZInput.xml
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\obj\Debug\GameWith.D87D6546.Up2Date
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\obj\Debug\GameWithClass.exe
+C:\Users\munataha fatima\Documents\OOPL\week 2\pd\GameWithClass\GameWithClass\obj\Debug\GameWithClass.pdb

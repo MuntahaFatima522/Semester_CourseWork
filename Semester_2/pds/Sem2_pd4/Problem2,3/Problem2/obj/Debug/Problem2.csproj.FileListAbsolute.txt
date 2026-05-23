@@ -1,0 +1,7 @@
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\bin\Debug\Problem2.exe.config
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\bin\Debug\Problem2.exe
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\bin\Debug\Problem2.pdb
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\obj\Debug\Problem2.csproj.AssemblyReference.cache
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\obj\Debug\Problem2.csproj.CoreCompileInputs.cache
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\obj\Debug\Problem2.exe
+C:\Users\munataha fatima\Documents\OOPL\week 4\pd\Problem2\Problem2\obj\Debug\Problem2.pdb

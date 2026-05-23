@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\ui\\absolutegradedcourseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\ui\\absolutegradedcourseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\bl\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\bl\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\bl\\gradedcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\bl\\gradedcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\bl\\absolutegradedcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\bl\\absolutegradedcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\bl\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\bl\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\ui\\projectui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\ui\\projectui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\ui\\gradedcourseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\ui\\gradedcourseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|c:\\users\\munataha fatima\\documents\\oopl\\week 9\\pd\\task 2\\task 2\\ui\\courseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4594BB13-B74E-4913-9CD6-D3B1B6472202}|Task 2\\Task 2.csproj|solutionrelative:task 2\\ui\\courseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\Project.cs",
+              "RelativeDocumentMoniker": "Task 2\\BL\\Project.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\Project.cs",
+              "RelativeToolTip": "Task 2\\BL\\Project.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAASwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:09:32.331Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\Program.cs",
+              "RelativeDocumentMoniker": "Task 2\\Program.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\Program.cs",
+              "RelativeToolTip": "Task 2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:27:19.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\ProjectUI.cs",
+              "RelativeDocumentMoniker": "Task 2\\UI\\ProjectUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\ProjectUI.cs",
+              "RelativeToolTip": "Task 2\\UI\\ProjectUI.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:10:30.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GradedCourseUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\GradedCourseUI.cs",
+              "RelativeDocumentMoniker": "Task 2\\UI\\GradedCourseUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\GradedCourseUI.cs",
+              "RelativeToolTip": "Task 2\\UI\\GradedCourseUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:10:21.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AbsoluteGradedCourseUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\AbsoluteGradedCourseUI.cs",
+              "RelativeDocumentMoniker": "Task 2\\UI\\AbsoluteGradedCourseUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\AbsoluteGradedCourseUI.cs",
+              "RelativeToolTip": "Task 2\\UI\\AbsoluteGradedCourseUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:10:04.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseUI.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\CourseUI.cs",
+              "RelativeDocumentMoniker": "Task 2\\UI\\CourseUI.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\UI\\CourseUI.cs",
+              "RelativeToolTip": "Task 2\\UI\\CourseUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:09:47.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GradedCourse.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\GradedCourse.cs",
+              "RelativeDocumentMoniker": "Task 2\\BL\\GradedCourse.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\GradedCourse.cs",
+              "RelativeToolTip": "Task 2\\BL\\GradedCourse.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:09:23.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AbsoluteGradedCourse.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\AbsoluteGradedCourse.cs",
+              "RelativeDocumentMoniker": "Task 2\\BL\\AbsoluteGradedCourse.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\AbsoluteGradedCourse.cs",
+              "RelativeToolTip": "Task 2\\BL\\AbsoluteGradedCourse.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA+wCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:09:11.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\Course.cs",
+              "RelativeDocumentMoniker": "Task 2\\BL\\Course.cs",
+              "ToolTip": "C:\\Users\\munataha fatima\\Documents\\OOPL\\week 9\\pd\\Task 2\\Task 2\\BL\\Course.cs",
+              "RelativeToolTip": "Task 2\\BL\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T05:08:57.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

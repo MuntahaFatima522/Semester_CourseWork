@@ -1,0 +1,7 @@
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\bin\Debug\Task 1 pd.exe.config
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\bin\Debug\Task 1 pd.exe
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\bin\Debug\Task 1 pd.pdb
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\obj\Debug\Task 1 pd.csproj.AssemblyReference.cache
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\obj\Debug\Task 1 pd.csproj.CoreCompileInputs.cache
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\obj\Debug\Task 1 pd.exe
+C:\Users\munataha fatima\Documents\OOPL\week 8\Task 1 pd\Task 1 pd\obj\Debug\Task 1 pd.pdb
